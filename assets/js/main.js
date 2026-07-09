@@ -68,28 +68,6 @@ const counterObserver = new IntersectionObserver((entries) => {
 
 counterEls.forEach(el => counterObserver.observe(el));
 
-// Contact form – simple validation & feedback
-const form = document.getElementById('contactForm');
-form.addEventListener('submit', (e) => {
-  e.preventDefault();
-
-  const btn = form.querySelector('button[type="submit"]');
-  btn.textContent = 'Invio in corso…';
-  btn.disabled = true;
-
-  // Simulate async send (replace with real fetch to backend/formspree/etc.)
-  setTimeout(() => {
-    btn.textContent = '✓ Messaggio inviato!';
-    btn.style.background = '#16a34a';
-    form.reset();
-
-    setTimeout(() => {
-      btn.textContent = 'Invia messaggio';
-      btn.style.background = '';
-      btn.disabled = false;
-    }, 4000);
-  }, 1200);
-});
 
 // Smooth scroll for anchor links (fallback for older browsers)
 document.querySelectorAll('a[href^="#"]').forEach(anchor => {

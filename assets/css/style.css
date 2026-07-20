@@ -970,7 +970,13 @@ h2 {
   .footer-inner    { grid-template-columns: 1fr; gap: 2rem; }
   .footer-bottom .container { flex-direction: column; text-align: center; }
   .stats-grid      { grid-template-columns: repeat(2, 1fr); gap: 1rem; }
-  .hero-inner      { flex-direction: column; align-items: flex-start; padding-block: 2rem; }
+  .hero-inner      { flex-direction: column; align-items: flex-start; padding-block: 2rem; gap: 2rem; }
+
+  /* Logo in cima alla hero su smartphone: primo elemento, poi il resto scorre */
+  .hero-visual     { display: flex; order: -1; width: 100%; justify-content: center; }
+  .hero-logo       { width: clamp(180px, 55vw, 300px); }
+  /* Il testo occupa tutta la larghezza cosi' va a capo senza sforare */
+  .hero-content    { width: 100%; max-width: 100%; }
 }
 
 @media (max-width: 480px) {

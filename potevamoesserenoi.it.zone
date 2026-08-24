@@ -1,0 +1,25 @@
+$ORIGIN potevamoesserenoi.it.
+$TTL 3600
+
+; SOA e NS indicativi: i valori reali sono gestiti dai nameserver
+; autoritativi di Hostinger (ns1.dns-parking.com / ns2.dns-parking.com
+; o quelli mostrati nel pannello hPanel). Aggiorna prima di un eventuale
+; import diretto su un altro provider DNS.
+@       IN      SOA     ns1.hostinger.com. hostmaster.potevamoesserenoi.it. (
+                        2026082401  ; serial (YYYYMMDDNN)
+                        3600        ; refresh
+                        900         ; retry
+                        1209600     ; expire
+                        3600 )      ; minimum TTL
+
+@       IN      NS      ns1.hostinger.com.
+@       IN      NS      ns2.hostinger.com.
+
+; --- GitHub Pages: dominio apex ---
+@       IN      A       185.199.108.153
+@       IN      A       185.199.109.153
+@       IN      A       185.199.110.153
+@       IN      A       185.199.111.153
+
+; --- GitHub Pages: sottodominio www ---
+www     IN      CNAME   marcoguttadauria.github.io.

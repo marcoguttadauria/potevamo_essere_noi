@@ -1006,3 +1006,15 @@ h2 {
   .container    { width: min(1640px, 86%); }
   .section      { padding: 7rem 0; }
 }
+
+/* Privacy preferences */
+.cookie-banner[hidden] { display: none; }
+.cookie-banner { position: fixed; z-index: 10000; left: 1rem; right: 1rem; bottom: 1rem; max-width: 640px; margin: auto; padding: 1.5rem; background: #fff; color: #222; border: 1px solid #999; border-radius: 12px; box-shadow: 0 8px 32px #0003; }
+.cookie-banner h2 { margin: 0 2rem .5rem 0; font-size: 1.25rem; }
+.cookie-banner p { margin: 0 0 1rem; }
+.cookie-banner a { color: #981d37; text-decoration: underline; }
+.cookie-close { position: absolute; top: .5rem; right: .75rem; border: 0; background: transparent; color: #222; font-size: 1.8rem; cursor: pointer; }
+.cookie-actions { display: flex; flex-wrap: wrap; gap: .75rem; }
+.cookie-actions button { padding: .65rem 1rem; border: 1px solid #871e35; border-radius: 6px; background: white; color: #871e35; font: inherit; cursor: pointer; }
+.cookie-actions button:last-child { background: #871e35; color: white; }
+.cookie-settings { border: 0; padding: 0; background: transparent; color: inherit; font: inherit; text-decoration: underline; cursor: pointer; }

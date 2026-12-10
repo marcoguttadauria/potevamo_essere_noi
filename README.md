@@ -42,10 +42,7 @@ python3 -m http.server 8000
 trasmettere l'IP dei visitatori ai server di Google (requisito GDPR). Nunito è un font
 variabile: un solo file per subset copre tutti i pesi da 400 a 900.
 
-**Nessun cookie, nessun tracciamento.** Il sito non installa cookie né usa strumenti di analisi.
-Per questo non serve un banner di consenso. Se in futuro si aggiungono analytics, pixel o
-contenuti incorporati di terze parti, diventa **obbligatorio** un banner di consenso preventivo
-conforme alle linee guida del Garante Privacy, e va aggiornata `privacy.html`.
+**Consenso.** Il sito non carica analytics, pixel o contenuti incorporati. Il banner salva la scelta nella memoria locale per 180 giorni. Prima di introdurre strumenti facoltativi occorre aggiornare l'informativa e implementare l'attivazione solo dopo consenso, la revoca e la rimozione dei relativi dati: il banner attuale non integra strumenti di terze parti.
 
 **Sezioni in stand-by.** Nel sorgente di `index.html` sono commentate — e quindi facilmente
 riattivabili — le sezioni *I nostri numeri*, *Testimonianze* e *Sostienici*. Quest'ultima va
